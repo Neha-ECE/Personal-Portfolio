@@ -1,7 +1,6 @@
-
 # Personal Portfolio Website
 
-A responsive personal portfolio website built with HTML and CSS. It showcases my background, technical skills, projects, and contact information.
+A responsive personal portfolio website built with HTML and CSS. It showcases my background, technical skills, projects, and contact information as an aspiring full stack developer (MERN stack).
 
 **🌐 Live Demo:** [Visit My Portfolio](https://neha-ece.github.io/Personal-Portfolio/)
 
@@ -9,9 +8,26 @@ A responsive personal portfolio website built with HTML and CSS. It showcases my
 
 ## About This Project
 
-I am an Electronics and Communication Engineering student at Rajkiya Engineering College, Sonbhadra, preparing for software engineering roles.
+I am an Electronics and Communication Engineering student at Rajkiya Engineering College, Sonbhadra. My goal is to become a Software Developer and Web Developer.
 
 I built this website to present my skills and projects in one place while practicing front-end development and creating my professional online presence.
+
+## Projects
+
+- **StayNest:** a full stack rental booking platform (React, Node.js, Express, MongoDB, JWT, Cloudinary).
+[Live demo](https://staynest-weld-alpha.vercel.app) | [GitHub](https://github.com/Neha-ECE/staynest)
+
+- **Library Management System:** a menu-driven C++ app with file handling and DSA.
+[GitHub](https://github.com/Neha-ECE/Library-Management-System)
+
+- **Traffic Light Simulator:** a four-lane junction simulation in C++ with queues and priority queues. 
+[GitHub](https://github.com/Neha-ECE/Traffic-Light-Simulator)
+
+- **LDR-Based Automatic Light Control System:** an Arduino college team project. 
+[GitHub](https://github.com/Neha-ECE/LDR-Automatic-Light-Control)
+
+- **Personal Portfolio Website:** this website, built with HTML and CSS. 
+[Live demo](https://neha-ece.github.io/Personal-Portfolio/)
 
 ## Features
 
@@ -71,7 +87,7 @@ No additional installation is required.
 ## Future Improvements
 
 - Add more interactive features using JavaScript
-- Improve the portfolio with additional projects
+- Add more projects as I build them
 - Add a resume download option
 - Further improve accessibility and user experience
 

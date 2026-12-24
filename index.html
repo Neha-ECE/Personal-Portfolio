@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Neha's portfolio. ECE student preparing for software engineering roles.">
+    <meta name="description" content="Neha's portfolio. ECE student and aspiring full stack developer (MERN).">
 
-    <title>Neha | Aspiring Software Engineer</title>
+    <title>Neha | Aspiring Full Stack Developer</title>
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -41,14 +41,17 @@
             <div class="content">
                 <h1>Hi, I'm <span>Neha</span></h1>
 
-                <h4>Aspiring Software Engineer</h4>
+                <h4>Aspiring Full Stack Developer | MERN Stack</h4>
 
+                <!-- UPDATE EACH SEMESTER: year of study -->
                 <p>
-                  I am an Electronics and Communication Engineering student who wants to become a Software Engineer. I solve problems with C++ and Data Structures & Algorithms, and I build full stack web apps with React, Node.js, Express.js, and MongoDB. I have built projects in C++, web development, and embedded systems. My best project is StayNest, a full stack rental booking platform. I am looking for software development internships.
+                  I am a third-year Electronics and Communication Engineering student. I want to become a Software Developer and Web Developer. I build full stack web apps with the MERN stack (MongoDB, Express.js, React, Node.js), and I solve problems with C++ and Data Structures &amp; Algorithms. My best project is StayNest, a rental booking platform that I built and deployed. I am looking for full stack and web development internships.
                 </p>
 
                 <div class="btn-group">
                     <a href="#projects">See Projects</a>
+                    <a href="https://staynest-weld-alpha.vercel.app"
+                       target="_blank" rel="noopener noreferrer">StayNest Live Demo</a>
                     <a href="#contact">Contact Me</a>
                 </div>
             </div>
@@ -80,60 +83,54 @@
         <section class="content-section" id="about">
             <h2>About Me</h2>
 
+            <!-- UPDATE EACH SEMESTER: year of study -->
             <p>
-               I am a 5th-semester Electronics and Communication Engineering student at Rajkiya Engineering College, Sonbhadra, with a strong interest in software development.
+               I am a third-year B.Tech student in Electronics and Communication Engineering at Rajkiya Engineering College, Sonbhadra (2024 &ndash; 2028). My goal is to become a Software Developer and Web Developer.
             </p>
 
             <p>
-               I build problem-solving skills through C++ and Data Structures & Algorithms. I also build full stack web applications. My main project, StayNest, is a rental booking platform made with React, Node.js, Express.js, and MongoDB. It has JWT login, property listings with image upload, and booking with an availability check.
+               I build full stack web applications with React, Node.js, Express.js, and MongoDB. My main project, StayNest, is a rental booking platform with secure login, listings with photos, search, and booking. The server blocks overlapping dates, past dates, and too many guests. I deployed it on Vercel and Render.
             </p>
 
             <p>
-               I am now learning Docker and deployment. I enjoy building practical projects, and my goal is to become a Software Engineer and work on real-world software.
+               I also practice C++ and Data Structures &amp; Algorithms to improve my problem-solving. I enjoy building practical projects, and I want to work on real-world software.
             </p>
         </section>
 
         <!-- Skills Section -->
-        <section class="content-section" id="skills">
-            <h2>Skills &amp; Learning</h2>
+            <section class="content-section" id="skills">
+            <h2>Skills</h2>
 
             <div class="skills-container">
 
                 <div class="skill-card">
-                    <h3>Programming</h3>
-                    <p>C++, Python</p>
-                    <span>Building My Foundations</span>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Problem Solving</h3>
-                    <p>Data Structures &amp; Algorithms</p>
-                    <span>Practicing &amp; Improving</span>
-                </div>
-
-                <div class="skill-card">
                     <h3>Web Development</h3>
-                    <p>HTML, CSS, JavaScript, React.js</p>
-                    <span>Learned the Fundamentals</span>
-                </div>
-
-                <div class="skill-card">
-                    <h3>Backend Development</h3>
-                    <p>Node.js, Express.js, REST APIs, JWT</p>
+                    <p>React.js, Node.js, Express.js, HTML5, CSS3, REST API, JWT Authentication, Axios, Cloudinary</p>
                     <span>Used in StayNest</span>
                 </div>
 
-                
+                <div class="skill-card">
+                    <h3>Languages</h3>
+                    <p>JavaScript, C++, Python</p>
+                    <span>JavaScript for the web, C++ for problem solving</span>
+                </div>
+
                 <div class="skill-card">
                     <h3>Database</h3>
-                    <p>MongoDB Atlas</p>
+                    <p>MongoDB, MongoDB Atlas, Mongoose</p>
                     <span>Used in StayNest</span>
                 </div>
 
                 <div class="skill-card">
-                    <h3>Developer Tools</h3>
-                    <p>Git, GitHub, Postman, Docker, VS Code</p>
-                    <span>>Git &amp; GitHub: Learned | Docker: Learned the basics | Postman: Used in StayNest</span>
+                    <h3>Tools</h3>
+                    <p>Git, GitHub, VS Code, Vercel, Render</p>
+                    <span>StayNest is deployed on Vercel and Render</span>
+                </div>
+
+                <div class="skill-card">
+                    <h3>CS Fundamentals</h3>
+                    <p>Data Structures &amp; Algorithms, Object-Oriented Programming, STL</p>
+                    <span>Practicing &amp; Improving</span>
                 </div>
 
             </div>
@@ -143,19 +140,22 @@
         <section class="content-section" id="projects">
             <h2>My Projects</h2>
 
-
             <div class="project-card">
-               <h3>StayNest-Full Stack Rental Booking Platform</h3>
-               <p>Built a full stack rental booking platform. Users can sign up with JWT authentication, list properties with image upload, search by location, and book stays. The app checks date availability before booking. Includes a dashboard to manage listings and bookings.</p>
-               <p class="tech">React · Node.js · Express · MongoDB · JWT</p>
+               <h3>StayNest &ndash; Full Stack Rental Booking Platform</h3>
+               <p>Built a full stack rental booking platform. Users can register and log in with JWT in an HTTP-only cookie, add, edit, and delete listings with photos stored on Cloudinary, search by location, and book stays. The server blocks overlapping dates, past dates, and guest counts above the limit, and it calculates the final price. Deployed on Vercel (frontend) and Render (backend).</p>
+               <p class="tech">React · Node.js · Express · MongoDB · JWT · Cloudinary · Axios</p>
                <a href="https://github.com/Neha-ECE/staynest"
                target="_blank" rel="noopener noreferrer">
                View on GitHub</a>
+               <span> | </span>
+               <a href="https://staynest-weld-alpha.vercel.app"
+               target="_blank" rel="noopener noreferrer">
+               Live Demo</a>
             </div>
 
             <div class="project-card">
                <h3>Library Management System</h3>
-               <p>Developed a menu-driven C++ application to manage books,members, issue/return operations, requests, and fines.Used file handling to store records and DSA for data management.</p>
+               <p>Developed a menu-driven C++ application to manage books, members, issue and return operations, requests, and fines. Used file handling to store records and DSA for data management.</p>
                <p class="tech">C++ · DSA · OOP · STL · File Handling</p>
                <a href="https://github.com/Neha-ECE/Library-Management-System"
                target="_blank" rel="noopener noreferrer">
@@ -203,7 +203,6 @@
                </a>
             </div>
 
-
             <p>
                 See all my work on
                 <a href="https://github.com/Neha-ECE"
@@ -217,8 +216,8 @@
             <h2>Let's Connect</h2>
 
             <p>
-                I am looking for software development internships and
-                entry-level opportunities. You can reach me here:
+                I am looking for full stack and web development internships.
+                You can reach me here:
             </p>
 
             <p>
